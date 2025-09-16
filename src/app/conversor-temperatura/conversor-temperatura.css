@@ -1,0 +1,98 @@
+.conversor-container {
+    max-width: 500px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #f4f7f9;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+    font-family: sans-serif;
+    border: 1px solid #e0e0e0;
+  }
+  
+  h2 {
+    text-align: center;
+    color: #1a2533;
+  }
+  
+  .description {
+    text-align: center;
+    color: #6c757d;
+    margin-bottom: 2rem;
+  }
+  
+  .input-group {
+    margin-bottom: 1.5rem;
+  }
+  
+  .input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #343a40;
+  }
+  
+  .input-group input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    box-sizing: border-box;
+  }
+  
+  .convert-btn {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .convert-btn:hover {
+    background-color: #007bff;
+  }
+  
+  .result-section {
+    margin-top: 2rem;
+  }
+  
+  .result-section h3 {
+    text-align: center;
+    color: #1a2533;
+    border-bottom: 1px solid #dee2e6;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .result-outputs {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+  }
+  
+  .result-box {
+    flex: 1;
+    padding: 1rem;
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    text-align: center;
+  }
+  
+  .result-box .label {
+    display: block;
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 0.5rem;
+  }
+  
+  .result-box .value {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #343a40;
+  }

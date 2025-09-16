@@ -1,0 +1,102 @@
+.apolice-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    font-family: sans-serif;
+  }
+  
+  h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 0.5rem;
+  }
+  
+  .description {
+    text-align: center;
+    color: #777;
+    margin-bottom: 2.5rem;
+  }
+  
+  .input-group {
+    margin-bottom: 1.5rem;
+  }
+  
+  .input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #555;
+  }
+  
+  .input-group input[type="text"],
+  .input-group input[type="number"] {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  
+  .input-group input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.25);
+  }
+  
+  .radio-group {
+    display: flex;
+    gap: 2rem;
+    margin-top: 0.5rem;
+  }
+  
+  .radio-group label {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    cursor: pointer;
+  }
+  
+  .radio-group input {
+    margin-right: 0.5rem;
+  }
+  
+  .calculate-btn {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .calculate-btn:hover {
+    background-color: #007bff;
+  }
+  
+  .result-section {
+    margin-top: 2.5rem;
+    padding: 1.5rem;
+    background-color: #e9f5ff;
+    border-left: 5px solid #007bff;
+    border-radius: 8px;
+    text-align: center;
+  }
+  
+  .result-section h3 {
+    margin: 0 0 1rem 0;
+    color: #333;
+  }
+  
+  .valor-apolice {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #0056b3;
+  }

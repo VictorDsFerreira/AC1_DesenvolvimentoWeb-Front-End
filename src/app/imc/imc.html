@@ -1,0 +1,22 @@
+<div class="imc-container">
+    <h2>Calculadora de IMC</h2>
+    <p class="description">Digite seu peso e altura para descobrir seu Índice de Massa Corporal.</p>
+  
+    <div class="input-group">
+      <label for="peso">Peso (em kg)</label>
+      <input type="number" id="peso" placeholder="Ex: 70.5" [(ngModel)]="peso">
+    </div>
+  
+    <div class="input-group">
+      <label for="altura">Altura (em metros)</label>
+      <input type="number" id="altura" placeholder="Ex: 1.75" [(ngModel)]="altura">
+    </div>
+  
+    <button class="calculate-btn" (click)="calcularIMC()">Calcular</button>
+  
+    <div *ngIf="imc !== null" class="result-section" [ngClass]="classificacaoClasse">
+      <h3>Seu Resultado</h3>
+      <p class="imc-value">IMC: <strong>{{ imc | number:'1.1-1' }}</strong></p>
+      <p class="imc-classificacao">Classificação: <strong>{{ classificacao }}</strong></p>
+    </div>
+  </div>

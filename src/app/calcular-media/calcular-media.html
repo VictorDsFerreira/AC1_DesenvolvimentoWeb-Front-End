@@ -1,0 +1,63 @@
+<form #mediaForm="ngForm" class="media-container">
+  <h2>Calculadora de Média Final</h2>
+  <p class="description">Insira suas notas de 0 a 10 para calcular a média.</p>
+
+  <div class="input-group">
+    <label for="ac1">Nota AC1</label>
+    <input type="number"  id="ac1" name="ac1" placeholder="Digite a nota da AC1" [(ngModel)]="ac1" required min="0" max="10" #ac1Input="ngModel">
+    
+    <div *ngIf="ac1Input.invalid && (ac1Input.dirty || ac1Input.touched)" class="error-message">
+      <div *ngIf="ac1Input.errors?.['required']">Campo obrigatório.</div>
+      <div *ngIf="ac1Input.errors?.['min']">A nota não pode ser negativa.</div>
+      <div *ngIf="ac1Input.errors?.['max']">A nota máxima é 10.</div>
+    </div>
+  </div>
+
+  <div class="input-group">
+    <label for="ac2">Nota AC2</label>
+    <input type="number"  id="ac2" name="ac2" placeholder="Digite a nota da AC2" [(ngModel)]="ac2" required min="0" max="10" #ac2Input="ngModel">
+
+    <div *ngIf="ac2Input.invalid && (ac2Input.dirty || ac2Input.touched)" class="error-message">
+      <div *ngIf="ac2Input.errors?.['required']">Campo obrigatório.</div>
+      <div *ngIf="ac2Input.errors?.['min']">A nota não pode ser negativa.</div>
+      <div *ngIf="ac2Input.errors?.['max']">A nota máxima é 10.</div>
+    </div>
+  </div>
+
+  <div class="input-group">
+    <label for="ag">Nota AG</label>
+    <input type="number"  id="ag" name="ag" placeholder="Digite a nota da AG" [(ngModel)]="ag" required min="0" max="10" #agInput="ngModel">
+
+    <div *ngIf="agInput.invalid && (agInput.dirty || agInput.touched)" class="error-message">
+      <div *ngIf="agInput.errors?.['required']">Campo obrigatório.</div>
+      <div *ngIf="agInput.errors?.['min']">A nota não pode ser negativa.</div>
+      <div *ngIf="agInput.errors?.['max']">A nota máxima é 10.</div>
+    </div>
+  </div>
+
+  <div class="input-group">
+    <label for="af">Nota AF</label>
+    <input type="number"  id="af" name="af" placeholder="Digite a nota da AF" [(ngModel)]="af" required min="0" max="10" #afInput="ngModel">
+    
+    <div *ngIf="afInput.invalid && (afInput.dirty || afInput.touched)" class="error-message">
+      <div *ngIf="afInput.errors?.['required']">Campo obrigatório.</div>
+      <div *ngIf="afInput.errors?.['min']">A nota não pode ser negativa.</div>
+      <div *ngIf="afInput.errors?.['max']">A nota máxima é 10.</div>
+    </div>
+  </div>
+
+  <button 
+    class="calculate-btn" 
+    (click)="calcularMedia()" 
+    [disabled]="mediaForm.invalid">
+    Calcular
+  </button>
+
+  <div *ngIf="mediaFinal !== null" class="result-section">
+    <h3>Resultado</h3>
+    <p>Sua Média Final é: <strong>{{ mediaFinal | number:'1.2-2' }}</strong></p>
+    <p class="status" [ngClass]="{'aprovado': status === 'Aprovado', 'reprovado': status === 'Reprovado'}">
+      Situação: <strong>{{ status }}</strong>
+    </p>
+  </div>
+</form>
